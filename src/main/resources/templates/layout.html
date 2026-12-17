@@ -5,6 +5,7 @@
   <title>Feature Flags Demo Application</title>
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootswatch@5.3.8/dist/cosmo/bootstrap.min.css" media="screen" integrity="sha384-QOrayDhdkHbTAsh/gb0iGlDY/xHwI3sdDvyHkxnfpY20Y+Pa8aRHFXmLQYklmIx/" crossorigin="anonymous" />
+  <link rel="stylesheet" href="/css/app.css" />
 </head>
 <body th:inline="text">
   <!-- Navbar -->
@@ -16,7 +17,7 @@
   <!-- End Navbar -->
 
   <!-- Content -->
-  <div layout:fragment="content" style="margin-top: 5em"></div>
+  <div layout:fragment="content" class="content-offset"></div>
   <!-- End Content -->
 
   <!-- Scripts -->
